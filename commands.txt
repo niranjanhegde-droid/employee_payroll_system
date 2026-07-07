@@ -1,0 +1,3 @@
+javac -cp ".;lib/*" -d bin src\db\*.java src\model\*.java src\dao\*.java src\ui\*.java src\Main.java
+
+java -cp ".;bin;lib/*" Main
